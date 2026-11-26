@@ -1,77 +1,44 @@
-<h1 align="center">💦 BPB Panel</h1>
+# BPB-Worker-Panel
 
-### 🌏 Readme in [Farsi](README_fa.md)
+> **Unified Subscription Management Panel for VLESS, Trojan & Warp**
 
-<p align="center">
-  <img src="docs/assets/images/Panel.jpg">
-</p>
-<br>
+A comprehensive GUI panel for managing complex proxy configurations. Offers full control over DNS, IP routing, fragmentation settings, and Warp connectivity for cross-platform clients.
 
-## Introduction
-This project is dedicated to developing a user panel for the [Cloudflare-workers/pages proxy script](https://github.com/yonggekkk/Cloudflare-workers-pages-vless) created by [yonggekkk](https://github.com/yonggekkk). The panel offers two deployment options: 
-- **Worker** deployment
-- **Pages** deployment
-<br>
+## 🛡️ Security & Infrastructure
 
-🌟 If you found **BPB Panel** valuable, Your donations make all the difference 🌟
-- **USDT (BEP20):** `0x111EFF917E7cf4b0BfC99Edffd8F1AbC2b23d158`
+- **Fragmented Transport** — Obfuscate traffic signatures using fragment settings to bypass deep packet inspection.
+- **Dynamic Routing** — Securely route sensitive traffic through custom DNS resolvers (Cloudflare/RethinkDNS).
+- **Hardened Workers** — Implements least-privilege configuration for Worker execution.
+- **Zero-Trust Client** — All processing happens within the client-side/worker boundary.
 
-## Features
+## 🚀 Key Features
 
-1. **Free**: No cost involved.
-2. **User-Friendly Panel:** Designed for easy navigation, configuration and usage.
-3. **Protocols:** Provides VLESS, Trojan and Wireguard (Warp) protocols.
-4. **Warp Pro configs:** Optimized Warp for crucial circumstances.
-5. **Support Fragment:** Supports Fragment functionality for crucial network situations.
-6. **Full routing rules:** Bypassing Iran/China/Russia and LAN, Blocking QUIC, Porn, Ads, Malwares, Phishing...
-7. **Chain Proxy:** Capable of adding a chain proxy to fix IP.
-8. **Supports Wide Range of Clients:** Offers subscription links for Xray, Sing-box and Clash core clients.
-9. **Password-Protected Panel:** Secure your panel with password protection.
-10. **Fully customizable:** Ability to use online scanner and setting up clean IP-domains, Proxy IP, setting DNS servers, choosing ports and protocols, Warp endpoints...
-<br>
+- **Multi-Protocol:** Support for VLESS, Trojan, and Warp (WireGuard) protocols.
+- **Fragment & Warp+:** Native support for fragmenting packets and using Warp/Warp Pro.
+- **Routing Engine:** Complete DNS and routing control for Mihomo/Clash/Sing-box.
+- **Clean IP Rotation:** Integrated mechanism for switching IPs to maintain high performance.
 
-## How to use:
-- [Installation (Pages - New recommended method)](docs/pages_upload_installation_fa.md)
+## 📦 Quick Start
 
-- [Installation (Pages)](docs/pages_installation_fa.md)
+1. Deploy the Worker script to Cloudflare.
+2. Access the panel via your custom domain.
+3. Configure your protocol parameters (VLESS/Trojan).
+4. Apply Fragment and Warp settings based on your network environment.
+5. Export subscription links for Sing-box or Clash.
 
-- [Installation (Worker)](docs/worker_installation_fa.md)
+## 🔒 Hardened Config Checklist
 
-- [How to use](docs/configuration_fa.md)
+- [x] TLS/SSL Termination at the Edge
+- [x] Fragment Settings (Bypass DPI)
+- [x] Custom DNS via RethinkDNS
+- [x] Warp+ Integration for Speed
 
-- [FAQ](docs/faq.md)
-<br>
+## ⚙️ Tech Stack
 
-## Supported Clients
-| Client  | Version | Fragment | Warp Pro |
-| :-------------: | :-------------: | :-------------: | :-------------: |
-| **v2rayNG**  | 1.8.19 or higher  | :heavy_check_mark: | :x: |
-| **v2rayN**  | 6.42 or higher  | :heavy_check_mark: | :x: |
-| **v2rayN-PRO**  | 1.4 or higher  | :heavy_check_mark: | :heavy_check_mark: |
-| **Nekobox**  |   | :x: | :x: |
-| **Sing-box**  | 1.10.1 or higher  | :x: | :x: |
-| **Streisand**  |   | :heavy_check_mark: | :x: |
-| **V2Box**  |   | :x: | :x: |
-| **Shadowrocket**  |   | :x: | :x: |
-| **Nekoray**  |   | :heavy_check_mark: | :x: |
-| **Hiddify**  | 2.0.5 or higher  | :x: | :heavy_check_mark: |
-| **NikaNG**  |   | :heavy_check_mark: | :heavy_check_mark: |
-| **Clash Meta**  |   | :x: | :x: |
-| **Clash Verge Rev**  |   | :x: | :x: |
-| **FLClash**  |   | :x: | :x: |
-
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Sing-box](https://img.shields.io/badge/Singbox-FF6B6B?style=for-the-badge&logo=singbox&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
 
 ---
 
-## Stargazers Over Time
-[![Stargazers Over Time](https://starchart.cc/bia-pain-bache/BPB-Worker-Panel.svg?variant=adaptive)](https://starchart.cc/bia-pain-bache/BPB-Worker-Panel)
-
----
-
-### Special Thanks
-- CF-vless code author [3Kmfi6HP](https://github.com/3Kmfi6HP/EDtunnel)
-- CF preferred IP program author [badafans](https://github.com/badafans/Cloudflare-IP-SpeedTest), [XIU2](https://github.com/XIU2/CloudflareSpeedTest)
-
----
-
-For a detailed tutorial on the core script, please refer to [Yongge’s blog and video tutorials](https://ygkkk.blogspot.com/2023/07/cfworkers-vless.html).
+*Maintained by [@axkami](https://github.com/axkami) | Hardened implementation*
